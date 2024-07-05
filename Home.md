@@ -107,10 +107,3 @@ A) 아쉬운 예:
 B) 좋은 예:
 이 부분은 본래 함수의 의도와 다르게 쓰인 것 같습니다. https://reactjs.org/docs/testing-recipes.html#rendering 이 문서에서 설명하는 rendering 메서드를 사용하는 것은 어떨까요?
 ```
-
-## 5. 참고 문서
-
-- [Code Review Checklist](https://www.evoketechnologies.com/blog/code-review-checklist-perform-effective-code-reviews/)
-- [구글 코드 리뷰 가이드](https://google.github.io/eng-practices/)
-- [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속](https://meetup.toast.com/posts/106)
-- [Code Health: Respectful Reviews == Useful Reviews](https://testing.googleblog.com/2019/11/code-health-respectful-reviews-useful.html)
